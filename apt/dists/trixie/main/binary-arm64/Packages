@@ -1,15 +1,15 @@
 Package: python3-monokrom
 Source: monokrom
-Version: 0.1.2
+Version: 0.1.3
 Architecture: arm64
 Maintainer: Joco <james@snaggingpixels.com>
-Installed-Size: 12861
+Installed-Size: 13120
 Depends: python3:any (>= 3.7~), python3-setuptools, python3-yaml, python3-pyqt5, python3-dbus.mainloop.pyqt5, python3-pyqt5.qtopengl, python3-pyqt5.qsci, python3-serial, python3-docopt, python3-qtpy, python3-psutil, python3-pyudev, python3-vtk9, python3-deepdiff, python3-sqlalchemy, python3-pyqtgraph, python3-simpleeval, qttools5-dev-tools
-Filename: pool/main/trixie/python3-monokrom_0.1.2_arm64.deb
-Size: 2236348
-MD5sum: 551fac435e9c88ebc0d65738442fcbfb
-SHA1: c711d17849ffa97ac38b0b4ab5eeeced2d925e2d
-SHA256: dd834d471489d268fb5936f6a9f1cc1489d6d0d3fbcc8c6128bb5d6f2154073f
+Filename: pool/main/trixie/python3-monokrom_0.1.3_arm64.deb
+Size: 2258668
+MD5sum: 07d762c996b47e765b4661d4c77399b5
+SHA1: 93c55059f7d0be7b8a74f326f3e32290d5c11216
+SHA256: 72263afe641215b0d03686d0696ca593dc34a8016d8143a75e46b93a2d50a9c8
 Section: cnc
 Priority: optional
 Homepage: https://qtpyvcp.com
