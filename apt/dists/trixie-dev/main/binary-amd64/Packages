@@ -76,10 +76,10 @@ Maintainer: TurBoss <j.l.toledano.l@gmail.com>
 Installed-Size: 17162
 Depends: python3-dunamai, python3:any (>= 3.11~), python3-setuptools, python3-yaml, python3-qtpyvcp, python3-pyside6.qtcore, python3-pyside6.qtdbus, python3-pyside6.qtopengl, python3-pyside6.qtwidgets, python3-qtpy, python3-dbus, python3-serial, python3-docopt, python3-psutil, python3-pyudev, python3-vtk9, python3-deepdiff, python3-sqlalchemy, python3-pyqtgraph, python3-simpleeval
 Filename: pool/main/trixie-dev/python3-turbonc_0.5.7.post40.dev0+610243f_amd64.deb
-Size: 15374264
-MD5sum: 1175df90589bd7f4d3182000c6b51632
-SHA1: 236f3d132768ae5871eabe3a6eacc05b04822ca0
-SHA256: 6a6a783906bda2f61d07e254f86498eb89804d97c17c305ebcc099fbbb47249e
+Size: 15374872
+MD5sum: 2b687a2d488b7c0ca6d6b91dc6e7729c
+SHA1: 2ea69dc7c911ec60c7e3708a3735586c655104ae
+SHA256: 08e0fbb959fef4bb488f6fc01736806506e0bc07c1ea083d01e4da0dff76111a
 Section: cnc
 Priority: optional
 Homepage: https://qtpyvcp.com
