@@ -70,16 +70,16 @@ Build-Ids: d7672889718dc5e619d96c538644a60430f39233
 
 Package: python3-turbonc
 Source: turbonc
-Version: 0.5.8.post2.dev0+b52fd40
+Version: 0.5.8.post3.dev0+16177fe
 Architecture: all
 Maintainer: TurBoss <j.l.toledano.l@gmail.com>
 Installed-Size: 17162
 Depends: python3-dunamai, python3:any (>= 3.11~), python3-setuptools, python3-yaml, python3-qtpyvcp, python3-pyside6.qtcore, python3-pyside6.qtdbus, python3-pyside6.qtopengl, python3-pyside6.qtwidgets, python3-qtpy, python3-dbus, python3-serial, python3-docopt, python3-psutil, python3-pyudev, python3-vtk9, python3-deepdiff, python3-sqlalchemy, python3-pyqtgraph, python3-simpleeval
-Filename: pool/main/trixie-dev/python3-turbonc_0.5.8.post2.dev0+b52fd40_all.deb
-Size: 15374688
-MD5sum: dfa58372179a394b3b049cd528f9792e
-SHA1: 2759ca9f0327ecc795aafb6827c15a049f2011f1
-SHA256: 1c18a59196c213a477bdd659a0ac43ba149f48916d72ebee1be5f713e3c47536
+Filename: pool/main/trixie-dev/python3-turbonc_0.5.8.post3.dev0+16177fe_all.deb
+Size: 15374728
+MD5sum: 42622598a3487e11cdb7c7ac1d0d5a2f
+SHA1: b78aca44642af83a18854affa5c83e6c8d59686d
+SHA256: f1535b720b4db358379c2decae1a28a1bf6d3592f4d658de009c5e200a830264
 Section: cnc
 Priority: optional
 Homepage: https://qtpyvcp.com
