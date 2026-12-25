@@ -70,16 +70,16 @@ Build-Ids: d7672889718dc5e619d96c538644a60430f39233
 
 Package: python3-turbonc
 Source: turbonc
-Version: 0.5.7
+Version: 0.5.8
 Architecture: amd64
 Maintainer: TurBoss <j.l.toledano.l@gmail.com>
-Installed-Size: 27385
-Depends: python3:any (>= 3.11~), python3-setuptools, python3-yaml, python3-qtpyvcp, python3-pyside6.qtcore, python3-pyside6.qtdbus, python3-pyside6.qtopengl, python3-pyside6.qtwidgets, python3-qtpy, python3-dbus, python3-serial, python3-docopt, python3-psutil, python3-pyudev, python3-vtk9, python3-deepdiff, python3-sqlalchemy, python3-pyqtgraph, python3-simpleeval
-Filename: pool/main/trixie/python3-turbonc_0.5.7_amd64.deb
-Size: 14730480
-MD5sum: bd69486d93b8885bfb6a8f9d27d1d7f5
-SHA1: e4ee23202cd580f9a8dd5a3dd7c2fff4ea713be2
-SHA256: eb46c7249c8e5587c55ff4bcc1effaa2ac2b9e8bb1b123259679976583e60e8a
+Installed-Size: 17162
+Depends: python3-dunamai, python3:any (>= 3.11~), python3-setuptools, python3-yaml, python3-qtpyvcp, python3-pyside6.qtcore, python3-pyside6.qtdbus, python3-pyside6.qtopengl, python3-pyside6.qtwidgets, python3-qtpy, python3-dbus, python3-serial, python3-docopt, python3-psutil, python3-pyudev, python3-vtk9, python3-deepdiff, python3-sqlalchemy, python3-pyqtgraph, python3-simpleeval
+Filename: pool/main/trixie/python3-turbonc_0.5.8_amd64.deb
+Size: 15374748
+MD5sum: 8123a434ff9cbf5b69d9d548f0c8c4f0
+SHA1: 8fae52fc19f767695b0cf94bb19c5cc95a90935b
+SHA256: faa732ff0049e6df64f3099b541e7db8c3f0597c1d04e02e0fa57a8fe02d117e
 Section: cnc
 Priority: optional
 Homepage: https://qtpyvcp.com
