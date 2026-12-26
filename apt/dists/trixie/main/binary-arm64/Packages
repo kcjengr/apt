@@ -17,16 +17,16 @@ Description: Monochrome style VCPs for LinuxCNC controlled Plasma cutters.
 
 Package: python3-probe-basic
 Source: probe-basic
-Version: 1.0.3
+Version: 1.0.4
 Architecture: arm64
 Maintainer: Kcjengr <kcjengr@gmail.com>
-Installed-Size: 65462
-Depends: python3-qtpy, python3:any (>= 3.7~), python3-setuptools, python3-qtpyvcp, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, python3-yaml, python3-pyside6.qtcore, python3-pyside6.qtdbus, python3-pyside6.qtopengl, python3-pyside6.qtwidgets, python3-pyside6.qtquick, pyside6-tools, python3-serial, python3-docopt, python3-psutil, python3-pyudev, python3-vtk9, python3-deepdiff, python3-sqlalchemy, python3-pyqtgraph, python3-simpleeval, qmlscene
-Filename: pool/main/trixie/python3-probe-basic_1.0.3_arm64.deb
-Size: 19462728
-MD5sum: bd09cf7685fc8a0f9c4938aa4750779a
-SHA1: f6689c2248cd5a20d0c386c7f8a703061dfccafa
-SHA256: 0ec2c980e3531a2b40270a2299c757cfd059eed0ab1895e77c03577724eecd4c
+Installed-Size: 69519
+Depends: python3-qtpy, python3:any (>= 3.7~), python3-setuptools, python3-qtpyvcp (>= 6.0.7-25.dev), qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, python3-yaml, python3-pyside6.qtcore, python3-pyside6.qtdbus, python3-pyside6.qtopengl, python3-pyside6.qtwidgets, python3-pyside6.qtquick, pyside6-tools, python3-serial, python3-docopt, python3-psutil, python3-pyudev, python3-vtk9, python3-deepdiff, python3-sqlalchemy, python3-pyqtgraph, qmlscene
+Filename: pool/main/trixie/python3-probe-basic_1.0.4_arm64.deb
+Size: 18447308
+MD5sum: d2b66c2b552078f17164ae5b9d4a2214
+SHA1: 77c00f57d5b06d156d99d009649d8b77b1d49160
+SHA256: 81d9da39839ffbb39a6fd648b1e81d38af7611c5bdc2f9adfef6ab5e4cb26efe
 Section: cnc
 Priority: optional
 Homepage: https://github.com/kcjengr/probe-basic
