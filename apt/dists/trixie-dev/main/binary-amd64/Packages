@@ -35,16 +35,16 @@ Python3-Extension: postinst
 
 Package: python3-qtpyvcp
 Source: qtpyvcp
-Version: 6.0.9-41.dev
+Version: 6.0.9-42.dev
 Architecture: amd64
 Maintainer: Kcjengr <kcjengr@gmail.com>
 Installed-Size: 6850
 Depends: python3 (<< 3.14), python3 (>= 3.13~), python3-qtpy, python3:any (>= 3.13~), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), python3-setuptools, python3-hiyapyco, python3-yaml, python3-pyside6.qtcore, python3-pyside6.qtdbus, python3-pyside6.qtdesigner, python3-pyside6.qtopengl, python3-pyside6.qtwidgets, python3-pyside6.qtquick, python3-pyside6.qtquickwidgets, python3-pyside6.qtquick3d, python3-pyside6.qtuitools, pyside6-tools, python3-pyside6.qsci | python3-pyqt5.qsci, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, qml6-module-qtquick3d, python3-serial, python3-docopt, python3-psutil, python3-pyudev, python3-deepdiff, python3-sqlalchemy, python3-pyqtgraph, python3-distro, qt6-base-dev-tools
-Filename: pool/main/trixie-dev/python3-qtpyvcp_6.0.9-41.dev_amd64.deb
-Size: 2199000
-MD5sum: 0906f90df939cf302196f1f85a38c678
-SHA1: 796d123ca46e61c7e02d0d213f9fe308170f3508
-SHA256: 29c0cb8b7537fd7f016a6b6fec3ad745e4e794d540444c850da7f548c8b84191
+Filename: pool/main/trixie-dev/python3-qtpyvcp_6.0.9-42.dev_amd64.deb
+Size: 2198440
+MD5sum: 1a2cbe3a630506aff70eca519f067a49
+SHA1: f6c5ae0b89b45f88dc9dbb0095a5fe5f945ff0b5
+SHA256: 1bd94d2d1c509901059e1fcb83f6356519be0e6214a1b1969e8d1f433c010e94
 Section: cnc
 Priority: optional
 Homepage: https://qtpyvcp.com
@@ -52,17 +52,17 @@ Description: QtPyVCP is a Qt and Python based framework for building virtual con
 
 Package: python3-qtpyvcp-dbgsym
 Source: qtpyvcp
-Version: 6.0.9-41.dev
+Version: 6.0.9-42.dev
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Kcjengr <kcjengr@gmail.com>
 Installed-Size: 1566
-Depends: python3-qtpyvcp (= 6.0.9-41.dev)
-Filename: pool/main/trixie-dev/python3-qtpyvcp-dbgsym_6.0.9-41.dev_amd64.deb
+Depends: python3-qtpyvcp (= 6.0.9-42.dev)
+Filename: pool/main/trixie-dev/python3-qtpyvcp-dbgsym_6.0.9-42.dev_amd64.deb
 Size: 1550172
-MD5sum: 3cf072802f6dc9c6f790ccab2ed1a0af
-SHA1: e048b28e9c93a33705ebbd3672b5474c4ccb25fa
-SHA256: 4e07519d7bf5d817104a06ccd69ff8ad80d074d0d0afa068fa4ec6b44903a284
+MD5sum: 89ba3d19302bd9dc3bb6347620995fbe
+SHA1: fa450a1f0f1409eee03d139a963a29605d30576e
+SHA256: 8f9c2c6384ef04bba80f54e5ee15a0e6f2541edd26d8231bdeecf343ad860764
 Section: debug
 Priority: optional
 Description: debug symbols for python3-qtpyvcp
