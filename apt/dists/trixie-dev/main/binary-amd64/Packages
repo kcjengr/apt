@@ -17,16 +17,16 @@ Description: Monochrome style VCPs for LinuxCNC controlled Plasma cutters.
 
 Package: python3-probe-basic
 Source: probe-basic
-Version: 1.0.4-11.dev
+Version: 1.0.4-15.dev
 Architecture: amd64
 Maintainer: Kcjengr <kcjengr@gmail.com>
-Installed-Size: 69597
+Installed-Size: 69735
 Depends: python3-qtpy, python3:any (>= 3.7~), python3-setuptools, python3-qtpyvcp (>= 6.0.8-35.dev), qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick, python3-yaml, python3-pyside6.qtcore, python3-pyside6.qtdbus, python3-pyside6.qtopengl, python3-pyside6.qtwidgets, python3-pyside6.qtquick, pyside6-tools, python3-serial, python3-docopt, python3-psutil, python3-pyudev, python3-deepdiff, python3-sqlalchemy, python3-pyqtgraph, qmlscene
-Filename: pool/main/trixie-dev/python3-probe-basic_1.0.4-11.dev_amd64.deb
-Size: 18467108
-MD5sum: ccb56e96a89de1e5e9823d768a0fc92f
-SHA1: ba28b1466731ba75e9f542de681b9809cda80277
-SHA256: 63b74b8ed0c5a02ce1b9a9cc5276160b0611548e84a72905c986fb2a7cda7c78
+Filename: pool/main/trixie-dev/python3-probe-basic_1.0.4-15.dev_amd64.deb
+Size: 18311612
+MD5sum: 078b7be8ec85cf7024ec57d2d49eb68b
+SHA1: 87430ebc1cbd7b2ae03f4bc8e6999fbb70cd546a
+SHA256: 55993a131bb33123cae9c82fa80b042f8f8fd7f02b7e9ef0de7f3c4c36c1683a
 Section: cnc
 Priority: optional
 Homepage: https://github.com/kcjengr/probe-basic
