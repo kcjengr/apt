@@ -1,0 +1,29 @@
+name: Announce live packages
+
+# The package site is refreshed by GitHub Pages after every publish, which
+# takes a good quarter of an hour.  When a refresh has finished, this posts
+# one message with the new versions to the chat.
+
+on:
+  workflow_run:
+    workflows: [pages-build-deployment]
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  announce:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: .github
+      - run: python3 .github/scripts/announce.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REFRESH_RUN_ID: ${{ github.event.workflow_run.id }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
