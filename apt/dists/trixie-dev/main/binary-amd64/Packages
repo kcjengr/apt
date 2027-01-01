@@ -1,15 +1,15 @@
 Package: python3-monokrom
 Source: monokrom
-Version: 0.1.3-17.dev
+Version: 0.1.3-35.dev
 Architecture: amd64
 Maintainer: Joco <james@snaggingpixels.com>
-Installed-Size: 13137
-Depends: python3:any (>= 3.10~), python3-qtpyvcp (>= 6.0.9-42.dev), python3-setuptools, python3-yaml, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtwidgets, python3-pyside6.qtquick, python3-pyside6.qtopengl, python3-pyside6.qtdbus, pyside6-tools, python3-serial, python3-docopt, python3-qtpy, python3-psutil, python3-pyudev, python3-deepdiff, python3-sqlalchemy, python3-pyqtgraph, python3-simpleeval
-Filename: pool/main/trixie-dev/python3-monokrom_0.1.3-17.dev_amd64.deb
-Size: 2264404
-MD5sum: 3e9c84d63b9d39db5813694949d09927
-SHA1: 0107c725020673e59d90b191e451c57ae6e90695
-SHA256: 01395caf4ebccbc0dc1384f807b469235893668c86803ed3d47711149c278858
+Installed-Size: 13401
+Depends: python3-ezdxf, python3:any (>= 3.10~), python3-qtpyvcp (>= 6.0.9-42.dev), python3-setuptools, python3-yaml, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtwidgets, python3-pyside6.qtquick, python3-pyside6.qtopengl, python3-pyside6.qtdbus, pyside6-tools, python3-serial, python3-docopt, python3-qtpy, python3-psutil, python3-pyudev, python3-deepdiff, python3-sqlalchemy, python3-pyqtgraph, python3-simpleeval
+Filename: pool/main/trixie-dev/python3-monokrom_0.1.3-35.dev_amd64.deb
+Size: 2302400
+MD5sum: 0d30be4adf9c51b8362677e9dc456ae6
+SHA1: 970ce6eef81eed1f417bc2783f2543144a38745f
+SHA256: 211eb0512116ea991587be2f478a0860511f0ef8624d9d9b2df073eea14ae22e
 Section: cnc
 Priority: optional
 Homepage: https://qtpyvcp.com
